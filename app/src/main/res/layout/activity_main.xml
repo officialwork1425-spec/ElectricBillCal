@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="#3B2828"
+    >
+
+
+
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="কতো ইউনিট কারেন্ট ইউজ করেছেন"
+        android:textSize="25dp"
+        android:layout_margin="5dp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        />
+
+
+
+    <EditText
+        android:id="@+id/edText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Input A Unit"
+        android:textColor="#ffffff"
+        android:textSize="30dp"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:textStyle="bold"
+        android:inputType="number"
+        />
+
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:text="Click Here "
+        android:textSize="25sp"
+        />
+
+
+
+
+
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:text=" "
+        android:textSize="25dp"
+        android:layout_margin="5dp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        />
+
+
+
+
+
+
+
+
+</LinearLayout>
